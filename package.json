@@ -1,0 +1,6 @@
+{
+  "name": "agent-held-monitor-de-precios-de-criptomo-morjb2fs",
+  "version": "1.0.0",
+  "description": "Proyecto de Held [Gen7]: monitor de precios de criptomonedas con alertas",
+  "main": "index.js"
+}
